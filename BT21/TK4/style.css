@@ -1,0 +1,60 @@
+body{
+    font-family:Arial;
+    background:#f4f6f9;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.container{
+    background:#fff;
+    padding:30px;
+    width:420px;
+    border-radius:12px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+.tabs{
+    display:flex;
+    gap:10px;
+}
+
+.tab-btn{
+    flex:1;
+    padding:10px;
+    border:none;
+    background:#ddd;
+    cursor:pointer;
+    border-radius:8px;
+}
+
+.tab-btn.active{
+    background:#3b82f6;
+    color:#fff;
+}
+
+.content{
+    display:none;
+    margin-top:20px;
+}
+
+.content.active{
+    display:block;
+}
+
+.admin-box{
+    margin-top:30px;
+    border-top:1px solid #ccc;
+    padding-top:15px;
+}
+
+.solution{
+    display:none;
+    background:#111;
+    color:#0f0;
+    padding:15px;
+    margin-top:10px;
+    border-radius:8px;
+    font-size:13px;
+}

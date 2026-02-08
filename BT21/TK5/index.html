@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Accordion Pro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Accordion Demo</h2>
+
+    <div class="accordion">
+
+        <div class="item">
+            <button class="header">
+                Giới thiệu
+                <span class="icon">+</span>
+            </button>
+            <div class="content">
+                <p>Đây là nội dung phần giới thiệu.</p>
+            </div>
+        </div>
+
+        <div class="item">
+            <button class="header">
+                Thông tin
+                <span class="icon">+</span>
+            </button>
+            <div class="content">
+                <p>Đây là nội dung thông tin.</p>
+            </div>
+        </div>
+
+        <div class="item">
+            <button class="header">
+                Liên hệ
+                <span class="icon">+</span>
+            </button>
+            <div class="content">
+                <p>Đây là nội dung liên hệ.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- ADMIN -->
+    <div class="admin">
+        <h3>Admin Mode</h3>
+        <input type="password" id="pass" placeholder="Nhập mật khẩu">
+        <button onclick="checkAdmin()">Bật Admin</button>
+    </div>
+
+    <!-- CODE ẨN -->
+    <div id="solution" class="solution">
+<pre>
+/* Mã giải pháp */
+const headers = document.querySelectorAll(".header");
+
+headers.forEach(h=>{
+ h.addEventListener("click",()=>{
+
+  const content = h.nextElementSibling;
+
+  document.querySelectorAll(".content").forEach(c=>{
+   if(c!==content){
+    c.style.maxHeight=null;
+    c.previousElementSibling.classList.remove("active");
+   }
+  });
+
+  h.classList.toggle("active");
+
+  if(content.style.maxHeight){
+   content.style.maxHeight=null;
+  }else{
+   content.style.maxHeight=content.scrollHeight+"px";
+  }
+ });
+});
+</pre>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

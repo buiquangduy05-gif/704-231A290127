@@ -1,0 +1,84 @@
+body{
+    font-family:Arial;
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:14px;
+    width:340px;
+    box-shadow:0 20px 40px rgba(0,0,0,0.3);
+}
+
+h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.input-group{
+    margin-bottom:15px;
+}
+
+input{
+    width:100%;
+    padding:10px;
+    border:2px solid #ccc;
+    border-radius:6px;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#667eea;
+    color:white;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    margin-top:10px;
+}
+
+button:hover{
+    transform:scale(1.03);
+}
+
+.result{
+    text-align:center;
+    margin-top:20px;
+}
+
+.low{color:orange;}
+.normal{color:green;}
+.high{color:red;}
+
+/* thanh BMI */
+.bar{
+    margin-top:20px;
+    height:12px;
+    background:linear-gradient(to right,orange,green,red);
+    border-radius:10px;
+    position:relative;
+}
+
+.indicator{
+    width:14px;
+    height:14px;
+    background:black;
+    border-radius:50%;
+    position:absolute;
+    top:-1px;
+    left:0;
+    transition:.4s;
+}
+
+/* history */
+.history{
+    margin-top:20px;
+    max-height:120px;
+    overflow:auto;
+    font-size:14px;
+}

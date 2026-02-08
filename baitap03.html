@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bài 3 - Game đoán số</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body data-page="bt03">
+
+<div class="wrap game">
+
+  <div class="top">
+    <h1><i class="ri-gamepad-line"></i> Game đoán số</h1>
+    <a class="back" href="index.html">
+      <i class="ri-arrow-left-line"></i> Trang chủ
+    </a>
+  </div>
+
+  <div class="card gamebox">
+
+    <div class="display" id="display">?</div>
+
+    <div class="row guess">
+      <input id="num" type="number" min="1" max="100" placeholder="1 - 100">
+      <button id="guessBtn">
+        <i class="ri-send-plane-fill"></i>
+      </button>
+      <button class="secondary" id="resetBtn">
+        <i class="ri-refresh-line"></i>
+      </button>
+    </div>
+
+    <div class="hint" id="hint">Nhập số và đoán</div>
+    <div class="tries" id="tries">Lượt thử: 0</div>
+
+  </div>
+<div class="note">
+      <b>Giải thích tư duy:</b> Tạo số bí mật bằng
+      <code>Math.floor(Math.random()*100)+1</code>.
+      Mỗi lần nhập sẽ kiểm tra hợp lệ (không NaN, trong 1..100).
+      Nếu đúng thì khóa nút đoán và bật pháo hoa CSS animation.
+    </div>
+
+</div>
+
+<div class="fireworks" id="fireworks"></div>
+
+<script src="js/script.js" defer></script>
+</body>
+</html>

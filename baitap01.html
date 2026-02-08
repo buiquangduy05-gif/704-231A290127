@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bài 1 - Carousel</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body data-page="bt01">
+
+<div class="wrap">
+
+  <div class="top">
+    <h1>Bài 1: Carousel hình ảnh</h1>
+    <a class="back" href="index.html"><i class="ri-arrow-left-line"></i> Trang chủ</a>
+  </div>
+
+  <div class="carousel" id="carousel">
+
+    <div class="progress">
+      <div class="bar" id="progressBar"></div>
+    </div>
+
+    <div class="track" id="track">
+      <div class="slide"><img src="images/img1.jpg"></div>
+      <div class="slide"><img src="images/img2.jpg"></div>
+      <div class="slide"><img src="images/img3.jpg"></div>
+      <div class="slide"><img src="images/img4.jpg"></div>
+      <div class="slide"><img src="images/img5.jpg"></div>
+      <div class="slide"><img src="images/img6.jpg"></div>
+    </div>
+
+    <button class="navbtn prev" id="prevBtn">
+      <i class="ri-arrow-left-s-line"></i>
+    </button>
+
+    <button class="navbtn next" id="nextBtn">
+      <i class="ri-arrow-right-s-line"></i>
+    </button>
+
+    <div class="dots" id="dots"></div>
+
+  </div>
+
+  <div class="thumbs" id="thumbs">
+    <img src="images/img1.jpg">
+    <img src="images/img2.jpg">
+    <img src="images/img3.jpg">
+    <img src="images/img4.jpg">
+    <img src="images/img5.jpg">
+    <img src="images/img6.jpg">
+  </div>
+
+  <div class="note">
+    Dùng biến <b>index</b> quản lý slide.  
+    Next: (index+1)%total  
+    Prev: (index-1+total)%total  
+    Auto 3s + pause khi hover.
+  </div>
+
+</div>
+
+<script src="js/script.js" defer></script>
+</body>
+</html>

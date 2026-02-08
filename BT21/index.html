@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bài tập 21 VHU</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background: linear-gradient(135deg,#141e30,#243b55);
+    color:white;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    background:rgba(0,0,0,0.3);
+    backdrop-filter: blur(10px);
+}
+
+.logo{
+    font-size:24px;
+    font-weight:700;
+}
+
+.student{
+    opacity:.8;
+}
+
+.hero{
+    text-align:center;
+    margin-top:80px;
+}
+
+.hero h1{
+    font-size:48px;
+    margin-bottom:10px;
+}
+
+.hero p{
+    opacity:.7;
+}
+
+.grid{
+    max-width:1100px;
+    margin:60px auto;
+    display:grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap:30px;
+    padding:20px;
+}
+
+.card{
+    background: rgba(255,255,255,0.05);
+    border-radius:20px;
+    padding:30px;
+    text-align:center;
+    backdrop-filter: blur(12px);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px) scale(1.03);
+    box-shadow:0 20px 40px rgba(0,0,0,0.5);
+}
+
+.card h2{
+    margin-bottom:10px;
+}
+
+.card p{
+    font-size:14px;
+    opacity:.7;
+    margin-bottom:20px;
+}
+
+.card a{
+    display:inline-block;
+    padding:10px 20px;
+    border-radius:8px;
+    background:#00c6ff;
+    color:white;
+    text-decoration:none;
+}
+
+.card a:hover{
+    background:#0072ff;
+}
+
+footer{
+    text-align:center;
+    margin-top:60px;
+    padding:20px;
+    opacity:.6;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">🚀 VHU Practice</div>
+    <div class="student">Bài tập 21</div>
+</nav>
+
+<section class="hero">
+    <h1>Danh sách bài tập</h1>
+    <p>Click vào từng bài để xem</p>
+</section>
+
+<div class="grid">
+
+    <div class="card">
+        <h2>TK4</h2>
+        <p>Tab View</p>
+        <a href="Tk4/index.html">Mở</a>
+    </div>
+
+    <div class="card">
+        <h2>TK5</h2>
+        <p>Accordion</p>
+        <a href="Tk5/index.html">Mở</a>
+    </div>
+
+    <div class="card">
+        <h2>K3</h2>
+        <p>Password Check</p>
+        <a href="K3/index.html">Mở</a>
+    </div>
+
+    <div class="card">
+        <h2>K7</h2>
+        <p>Parallax</p>
+        <a href="K7/index.html">Mở</a>
+    </div>
+
+    <div class="card">
+        <h2>K8</h2>
+        <p>BMI</p>
+        <a href="K8/index.html">Mở</a>
+    </div>
+
+</div>
+
+<footer>
+© 2026 - VHU
+</footer>
+
+</body>
+</html>

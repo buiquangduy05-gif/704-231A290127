@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tab View Admin</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Tab View</h2>
+
+    <!-- TAB BUTTON -->
+    <div class="tabs">
+        <button class="tab-btn active" data-tab="0">Tab 1</button>
+        <button class="tab-btn" data-tab="1">Tab 2</button>
+        <button class="tab-btn" data-tab="2">Tab 3</button>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="tab-content">
+        <div class="content active">Nội dung Tab 1</div>
+        <div class="content">Nội dung Tab 2</div>
+        <div class="content">Nội dung Tab 3</div>
+    </div>
+
+    <!-- ADMIN -->
+    <div class="admin-box">
+        <h3>Admin Mode</h3>
+        <input type="password" id="pass" placeholder="Nhập mật khẩu">
+        <button onclick="checkAdmin()">Bật Admin</button>
+    </div>
+
+    <!-- CODE ẨN -->
+    <div id="solution" class="solution">
+<pre>
+/* Mã giải pháp */
+const buttons = document.querySelectorAll(".tab-btn");
+const contents = document.querySelectorAll(".content");
+
+buttons.forEach(btn=>{
+ btn.addEventListener("click",()=>{
+  buttons.forEach(b=>b.classList.remove("active"));
+  contents.forEach(c=>c.classList.remove("active"));
+
+  btn.classList.add("active");
+  contents[btn.dataset.tab].classList.add("active");
+ });
+});
+</pre>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

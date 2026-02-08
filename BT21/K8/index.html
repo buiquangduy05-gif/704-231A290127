@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BMI Calculator VIP</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="card">
+    <h2>💪 Tính chỉ số BMI</h2>
+
+    <div class="input-group">
+        <label>Cân nặng (kg)</label>
+        <input type="number" id="weight" placeholder="VD: 60">
+    </div>
+
+    <div class="input-group">
+        <label>Chiều cao (m)</label>
+        <input type="number" step="0.01" id="height" placeholder="VD: 1.7">
+    </div>
+
+    <button onclick="calcBMI()">Tính BMI</button>
+
+    <div class="result">
+        <h3 id="bmiValue">BMI: --</h3>
+        <p id="bmiType">Phân loại: --</p>
+    </div>
+
+    <!-- thanh BMI -->
+    <div class="bar">
+        <div class="indicator" id="indicator"></div>
+    </div>
+
+    <!-- lịch sử -->
+    <div class="history">
+        <h4>Lịch sử</h4>
+        <ul id="list"></ul>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

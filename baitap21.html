@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bài 21 • VIP PRO</title>
+
+  <!-- font + icon -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body data-page="bt21">
+
+<!-- ===== HEADER ===== -->
+<header class="topbar glass">
+  <div class="container topbar__inner">
+    
+    <div class="brand">
+      <div class="brand__logo glow">704</div>
+      <div>
+        <div class="brand__title">Bài Tập 21</div>
+        <div class="brand__sub">Tab • Accordion • Form • Parallax • BMI</div>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a href="index.html">🏠 Home</a>
+      <a href="baitap01.html">🎞️ Bài 1</a>
+      <a href="baitap02.html">📝 Bài 2</a>
+      <a href="baitap03.html">🎮 Bài 3</a>
+      <a href="baitap20.html">📘 Bài 20</a>
+      <a href="baitap21.html" class="active">📚 Bài 21</a>
+      <a href="about.html">👤</a>
+      <a href="contact.html">✉️</a>
+    </nav>
+
+  </div>
+</header>
+
+<!-- ===== MAIN ===== -->
+<main class="container">
+
+  <!-- HERO -->
+  <section class="card hero">
+    <h1>🚀 Trang giải Bài 21</h1>
+    <p>Giao diện nâng cấp: animation, glass UI, shadow, smooth effect.</p>
+
+    <div class="toolbar center">
+      <a class="pill" href="#tk4">TK4</a>
+      <a class="pill" href="#tk5">TK5</a>
+      <a class="pill" href="#k3">K3</a>
+      <a class="pill" href="#k7">K7</a>
+      <a class="pill" href="#k8">K8</a>
+    </div>
+  </section>
+
+  <!-- ================= TK4 ================= -->
+  <section id="tk4" class="card section fade-in">
+    <h2>🗂️ Tab View</h2>
+
+    <div class="tabs modern-tabs">
+      <button class="tab-btn active" data-tab="tab1">HTML</button>
+      <button class="tab-btn" data-tab="tab2">CSS</button>
+      <button class="tab-btn" data-tab="tab3">JS</button>
+    </div>
+
+    <div id="tab1" class="tab-content active glass">
+      HTML: thẻ, form, table, semantic layout.
+    </div>
+    <div id="tab2" class="tab-content glass">
+      CSS: flexbox, grid, responsive, animation.
+    </div>
+    <div id="tab3" class="tab-content glass">
+      JS: DOM, event, localStorage, effect.
+    </div>
+  </section>
+
+  <!-- ================= TK5 ================= -->
+  <section id="tk5" class="card section fade-in">
+    <h2>🪗 Accordion</h2>
+
+    <div class="acc-item glass">
+      <button class="acc-head" data-acc="acc1">
+        Accordion 1 <span>+</span>
+      </button>
+      <div class="acc-body" id="acc1">
+        Toggle + animation max-height mượt.
+      </div>
+    </div>
+
+    <div class="acc-item glass">
+      <button class="acc-head" data-acc="acc2">
+        Accordion 2 <span>+</span>
+      </button>
+      <div class="acc-body" id="acc2">
+        JS dùng scrollHeight.
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= K3 ================= -->
+  <section id="k3" class="card section fade-in">
+    <h2>🔐 Kiểm tra mật khẩu</h2>
+
+    <form id="reg-form" class="form glass">
+      <label>Mật khẩu
+        <input id="pass1" type="password" required minlength="6">
+      </label>
+
+      <label>Nhập lại mật khẩu
+        <input id="pass2" type="password" required minlength="6">
+      </label>
+
+      <button class="btn glow" type="submit">Đăng ký</button>
+
+      <div id="error-msg" class="err"></div>
+      <div id="ok-msg" class="note"></div>
+    </form>
+  </section>
+
+  <!-- ================= PARALLAX ================= -->
+  <section id="k7" class="card section fade-in">
+    <h2>🌄 Parallax</h2>
+
+    <div class="parallax-wrap pro">
+      <div id="parallax-bg" class="parallax-bg"></div>
+      <div class="parallax-text">PARALLAX PRO</div>
+    </div>
+  </section>
+
+  <!-- ================= BMI ================= -->
+  <section id="k8" class="card section fade-in">
+    <h2>⚖️ BMI Calculator</h2>
+
+    <div class="grid2">
+      <label>Cân nặng
+        <input id="weight" type="number">
+      </label>
+
+      <label>Chiều cao
+        <input id="height" type="number">
+      </label>
+    </div>
+
+    <div class="toolbar">
+      <button class="btn" id="bmiBtn">Tính</button>
+      <button class="btn btn--ghost" id="bmiReset">Reset</button>
+    </div>
+
+    <div id="bmiOut" class="bmi-result glass"></div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">704 • VIP VERSION</div>
+</footer>
+
+<script src="js/script.js" defer></script>
+</body>
+</html>

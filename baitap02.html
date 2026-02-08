@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bài 2 - Danh Sách Công Việc Cần Làm</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body data-page="bt02">
+
+<div class="wrap">
+
+  <div class="top">
+    <h1><i class="ri-task-line"></i> Bài 2: Danh sách công việc</h1>
+    <a class="back" href="index.html">
+      <i class="ri-arrow-left-line"></i> Trang chủ
+    </a>
+  </div>
+
+  <div class="card todo">
+
+    <div class="todo__input">
+      <input id="taskInput" type="text" placeholder="Nhập công việc..." maxlength="80">
+      <button id="addBtn"><i class="ri-add-line"></i></button>
+    </div>
+    <div class="todo__filters">
+      <button data-filter="all" class="active">Tất cả</button>
+      <button data-filter="done">Hoàn thành</button>
+      <button data-filter="todo">Chưa xong</button>
+      <button id="clearBtn" class="danger">
+        <i class="ri-delete-bin-line"></i> Xóa hết
+      </button>
+    </div>
+    <div class="meta">
+      <div>Tasks: <b id="count">0</b></div>
+      <div>Lưu: <b>LocalStorage</b></div>
+    </div>
+    <ul id="list" class="todo__list"></ul>
+  </div>
+  <div class="note">
+   <b>Giải thích tư duy:</b> Dùng mảng <code>tasks</code> làm state.
+      Mỗi lần add/edit/delete chỉ cập nhật mảng rồi gọi <code>render()</code>.
+      LocalStorage lưu JSON: <code>localStorage.setItem(key, JSON.stringify(tasks))</code>
+      giúp reload trang không mất dữ liệu.
+  </div>
+
+</div>
+
+<script src="js/script.js" defer></script>
+</body>
+</html>
